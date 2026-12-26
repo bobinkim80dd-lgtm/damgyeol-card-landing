@@ -448,12 +448,10 @@ img{max-width:100%;}
 .footer::before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:linear-gradient(90deg,rgba(200,160,85,0),#C8A055 30%,#F0D79E 50%,#C8A055 70%,rgba(200,160,85,0));}
 .footer-brand{display:flex;align-items:center;gap:8px;}
 .footer-brand .brand-name{font-size:20px;color:#F8F4EC;}
-.footer-tag{font-size:13px;font-weight:700;color:#E9C681;letter-spacing:-.01em;margin-top:4px;}
-.biz{margin-top:14px;padding-top:13px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:5px;}
-.biz div{display:flex;gap:8px;font-size:12px;line-height:1.55;letter-spacing:-.01em;}
-.biz dt{flex:0 0 88px;color:#8D99AE;font-weight:600;}
-.biz dd{flex:1 1 auto;min-width:0;color:#C9D0DD;font-weight:500;}
-.biz a{color:#E9C681;text-decoration:none;}
+.biz{margin-top:11px;padding-top:10px;border-top:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column;gap:0;font-size:10.5px;font-weight:400;line-height:1.65;letter-spacing:-.01em;color:rgba(255,255,255,.46);}
+.biz p{margin:0;}
+.biz .sep{color:rgba(255,255,255,.24);padding:0 2px;}
+.biz a{color:inherit;text-decoration:none;}
 .footer-note{margin-top:12px;font-size:11.5px;color:#8D99AE;line-height:1.6;letter-spacing:-.01em;}
 .footer-copy{margin-top:8px;font-size:11.5px;color:#75809A;}
 
@@ -1009,16 +1007,11 @@ window.PAYAPP_CONFIG = {
       <span class="seal" aria-hidden="true">結</span>
       <span class="brand-name">담결명리원</span>
     </div>
-    <p class="footer-tag">15년 경력 명리심리상담사</p>
-    <dl class="biz" aria-label="사업자 정보">
-      <div><dt>상호명</dt><dd>담결명리원</dd></div>
-      <div><dt>대표</dt><dd>김보빈</dd></div>
-      <div><dt>사업자등록번호</dt><dd>111-52-25218</dd></div>
-      <div><dt>통신판매업</dt><dd>제2026-부산사상구-0224호</dd></div>
-      <div><dt>사업장 주소</dt><dd>부산광역시 사상구 사상로 330, 6층 601호 B04 (덕포동, 인디안아울렛)</dd></div>
-      <div><dt>고객센터</dt><dd><a href="tel:01057222235">010-5722-2235</a></dd></div>
-      <div><dt>이메일</dt><dd><a href="mailto:damgyeolsaju@gmail.com">damgyeolsaju@gmail.com</a></dd></div>
-    </dl>
+    <div class="biz" role="group" aria-label="사업자 정보">
+      <p>상호명 담결명리원 <span class="sep" aria-hidden="true">|</span> 대표 김보빈 <span class="sep" aria-hidden="true">|</span> 사업자등록번호 111-52-25218</p>
+      <p>통신판매업 제2026-부산사상구-0224호 <span class="sep" aria-hidden="true">|</span> 부산광역시 사상구 사상로 330, 6층 601호 B04 (덕포동, 인디안아울렛)</p>
+      <p>고객센터 <a href="tel:01057222235">010-5722-2235</a> <span class="sep" aria-hidden="true">|</span> 이메일 <a href="mailto:damgyeolsaju@gmail.com">damgyeolsaju@gmail.com</a></p>
+    </div>
     <p class="footer-note">사주 풀이는 참고 자료로 활용해 주시고, 방향성을 제시하는 데 그칩니다. 모든 결정은 신중한 본인의 판단에 따라 주시길 바랍니다.</p>
     <p class="footer-copy">© 담결명리원. All rights reserved.</p>
   </footer>
