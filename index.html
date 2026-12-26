@@ -191,7 +191,7 @@ img{max-width:100%;}
 .sec-title{font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.25;}
 .sec-hint{margin-left:auto;font-size:12px;font-weight:500;color:#7A8496;letter-spacing:-.01em;white-space:nowrap;}
 
-/* --- ① 상품 선택 (4종 사다리) --- */
+/* --- ① 상품 선택 (5종 사다리) --- */
 .opt{
   position:relative;display:flex;align-items:flex-start;gap:10px;
   padding:9px 10px 10px 11px;border-radius:14px;
@@ -514,12 +514,13 @@ img{max-width:100%;}
 
 <!-- ============================================================
      페이앱(PayApp) 연동 설정 — 여기만 바꾸면 됩니다.
-     ① payapp.kr 에서 4종 상품의 결제 링크를 만든 뒤 아래 cardLinks 에 주소를 넣으면
+     ① payapp.kr 에서 5종 상품의 결제 링크를 만든 뒤 아래 cardLinks 에 주소를 넣으면
         [결제하기] 버튼이 선택한 상품의 결제창으로 곧바로 이동합니다.
-        - bait    : 핵심 맛보기 사주   9,900원
-        - newyear : 2027 신년운세     19,800원
-        - single  : 1인 정밀 사주     29,800원
-        - couple  : 2인 궁합 포함     55,000원
+        - bait    : 핵심 맛보기 사주     9,900원
+        - newyear : 2027 신년운세       19,800원
+        - single  : 1인 정밀 사주       29,800원
+        - reunion : 2인 재회운 정밀 분석 34,900원
+        - couple  : 2인 궁합 포함       55,000원
      ② 링크가 비어 있으면 주문서 접수 모달(주문서 복사 + 카톡 1:1 안내 + 계좌 안내)이 뜹니다.
      ③ userid 는 향후 페이앱 API 연동용으로 남겨 둔 값입니다.
         ※ 실제 연동 KEY·VALUE·비밀키(requestkey)는 절대 이 파일에 적지 마세요. (서버 환경변수로만)
@@ -530,6 +531,7 @@ window.PAYAPP_CONFIG = {
     bait: "https://www.payapp.kr/L/z4qNrE",     // 핵심 맛보기 사주 9,900원 — 페이앱 결제 링크
     newyear: "https://www.payapp.kr/L/z4qNs4",  // 2027 신년운세 19,800원 — 페이앱 결제 링크
     single: "https://www.payapp.kr/L/z4qNtE",   // 1인 정밀 사주 29,800원 — 페이앱 결제 링크
+    reunion: "https://www.payapp.kr/L/z4qNEA",  // 2인 재회운 정밀 분석 34,900원 — 페이앱 결제 링크
     couple: "https://www.payapp.kr/L/z4qNu5"    // 2인 궁합 포함 55,000원 — 페이앱 결제 링크
   },
   userid: ""      // 페이앱 아이디 (향후 API 확장용)
@@ -685,6 +687,18 @@ window.PAYAPP_CONFIG = {
           </span>
         </label>
 
+        <label class="opt" id="optReunion" for="prodReunion">
+          <input type="radio" id="prodReunion" name="product" value="reunion">
+          <span class="radio" aria-hidden="true"></span>
+          <span class="opt-body">
+            <span class="opt-top">
+              <span class="opt-title">2인 재회운 정밀 분석 <span class="tagline">두 사람</span></span>
+              <span class="opt-price"><span class="opt-now">34,900원</span></span>
+            </span>
+            <span class="opt-desc">두 사람 사주로 봅니다 · 연락 시기<br>재회 가능성 · 조심할 말</span>
+          </span>
+        </label>
+
         <label class="opt" id="optCouple" for="prodCouple">
           <input type="radio" id="prodCouple" name="product" value="couple">
           <span class="radio" aria-hidden="true"></span>
@@ -772,7 +786,7 @@ window.PAYAPP_CONFIG = {
               <div class="couple-head">
                 <span class="couple-tag">2인</span>
                 <span class="couple-title">상대방 정보</span>
-                <span class="couple-sub">궁합 분석에 함께 들어가요</span>
+                <span class="couple-sub" id="coupleSub">궁합 분석에 함께 들어가요</span>
               </div>
 
               <div class="field">
@@ -892,7 +906,7 @@ window.PAYAPP_CONFIG = {
         <p class="err err-center" id="errAgree" role="alert" hidden></p>
 
         <button class="cta-btn" id="ctaBtn" type="button"><span class="cta-main">29,800원 결제하기</span><span class="cta-sub">카드 · 간편결제 · 계좌이체</span></button>
-        <p class="cta-assure" id="ctaAssure"><b>결제 즉시 접수 완료</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1</p>
+        <p class="cta-assure" id="ctaAssure"><b>결제 즉시 접수</b> · 결제 후 카톡으로 성함·생년월일시를 남겨 주세요</p>
         <p class="cta-foot">담결명리원 · 15년 경력 명리심리상담사</p>
       </div>
 
@@ -1072,10 +1086,13 @@ window.PAYAPP_CONFIG = {
     bait: { name: '핵심 맛보기 사주 (1~5쪽 기본 사주 분석표)', priceText: '9,900원', wasText: '' },
     newyear: { name: '2027 신년운세 (월별 좋은 달·조심할 달 집중 분석)', priceText: '19,800원', wasText: '' },
     single: { name: '1인 정밀 사주 분석서', priceText: '29,800원', wasText: '59,600원' },
+    reunion: { name: '2인 재회운 정밀 분석 (두 사람 사주)', priceText: '34,900원', wasText: '' },
     couple: { name: '2인 궁합 포함 (궁합 + 각자 분석지 PDF)', priceText: '55,000원', wasText: '' }
   };
-  var PRODUCT_KEYS = ['bait', 'newyear', 'single', 'couple'];
-  var OPT_IDS = { bait: 'optBait', newyear: 'optNewyear', single: 'optSingle', couple: 'optCouple' };
+  var PRODUCT_KEYS = ['bait', 'newyear', 'single', 'reunion', 'couple'];
+  var OPT_IDS = { bait: 'optBait', newyear: 'optNewyear', single: 'optSingle', reunion: 'optReunion', couple: 'optCouple' };
+  /* 상대방(2인) 정보를 함께 받는 상품 — 궁합 · 재회운 */
+  function needsPartner(key) { return key === 'couple' || key === 'reunion'; }
   var MAX_YEAR = new Date().getFullYear();
 
   var state = {
@@ -1166,8 +1183,9 @@ window.PAYAPP_CONFIG = {
     PRODUCT_KEYS.forEach(function (k) {
       $(OPT_IDS[k]).classList.toggle('on', k === key);
     });
-    toggleReveal($('coupleReveal'), key === 'couple');
-    if (key !== 'couple') {
+    toggleReveal($('coupleReveal'), needsPartner(key));
+    $('coupleSub').textContent = key === 'reunion' ? '재회운도 두 사람 사주로 봅니다' : '궁합 분석에 함께 들어가요';
+    if (!needsPartner(key)) {
       setFieldError([$('wrapPBirth')], $('errPBirth'), '');
       setFieldError([$('wrapPTime')], $('errPTime'), '');
     }
@@ -1198,7 +1216,7 @@ window.PAYAPP_CONFIG = {
     $('bankAmt').textContent = p.priceText;
     $('ctaAssure').innerHTML = isBank
       ? '<b>입금 확인 후 바로 접수</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1'
-      : '<b>결제 즉시 접수 완료</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1';
+      : '<b>결제 즉시 접수</b> · 결제 후 카톡으로 성함·생년월일시를 남겨 주세요';
   }
 
   /* ---------------- 시간 모름 토글 ---------------- */
@@ -1324,7 +1342,7 @@ window.PAYAPP_CONFIG = {
       fail($('contact'));
     } else { setFieldError([$('wrapContact')], $('errContact'), ''); }
 
-    if (state.product === 'couple') {
+    if (needsPartner(state.product)) {
       var pb = $('pBirthDate').value.trim();
       if (!pb) {
         setFieldError([$('wrapPBirth')], $('errPBirth'), '상대방 생년월일을 적어 주세요.');
@@ -1371,7 +1389,7 @@ window.PAYAPP_CONFIG = {
     L.push('이름: ' + $('name').value.trim() + ' (' + radioValue('calType') + ' · ' + radioValue('gender') + ')');
     L.push('생년월일: ' + $('birthDate').value.trim());
     L.push('태어난 시간: ' + (state.timeUnknown ? '모름' : $('birthTime').value.trim()));
-    if (state.product === 'couple') {
+    if (needsPartner(state.product)) {
       L.push('상대방: ' + radioValue('pCalType') + ' · ' + radioValue('pGender') + ' · '
         + $('pBirthDate').value.trim() + ' · 태어난 시간 ' + (state.pTimeUnknown ? '모름' : $('pBirthTime').value.trim()));
     }
