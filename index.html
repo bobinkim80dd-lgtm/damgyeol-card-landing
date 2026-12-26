@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>담결명리원 | 정밀 사주 분석서 — 카드결제 신청</title>
-<meta name="description" content="15년 경력 명리심리상담사 담결명리원의 1:1 맞춤 사주 분석서(PDF). 100쪽 이상 분석지, 결제 후 24시간 내 발송, 7일 무료질문 포함. 카드·카카오페이·네이버페이로 바로 신청하세요.">
+<title>담결명리원 | 정밀 사주 분석서 — 신청·결제</title>
+<meta name="description" content="15년 경력 명리심리상담사 담결명리원의 1:1 맞춤 사주 분석서(PDF). 100쪽 이상 분석지, 결제 후 24시간 내 발송, 7일 무료질문 포함. 카드·간편결제·계좌이체로 바로 신청하세요.">
 <meta name="theme-color" content="#182233">
 <meta property="og:type" content="website">
-<meta property="og:title" content="담결명리원 | 정밀 사주 분석서 — 카드결제 신청">
-<meta property="og:description" content="100쪽 이상 맞춤 분석서 PDF, 결제 후 24시간 내 발송, 7일 무료질문 포함. 카드·카카오페이·네이버페이로 바로 신청하세요.">
+<meta property="og:title" content="담결명리원 | 정밀 사주 분석서 — 신청·결제">
+<meta property="og:description" content="100쪽 이상 맞춤 분석서 PDF, 결제 후 24시간 내 발송, 7일 무료질문 포함. 카드·간편결제·계좌이체로 바로 신청하세요.">
 <meta property="og:image" content="https://bobinkim80dd-lgtm.github.io/damgyeol-card-landing/assets/hero-v9-3-large.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,6 +120,23 @@ img{max-width:100%;}
 .blist b{display:block;font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.35;}
 .blist .bsub{display:block;font-size:14px;font-weight:600;color:var(--muted);letter-spacing:-.02em;line-height:1.4;margin-top:2px;}
 
+/* ============ 3-2. 고급 분석 미리보기 (1인 정밀 사주) ============ */
+.preview{padding:16px 16px 0;}
+.preview-head{text-align:center;padding:0 4px;}
+.preview-title{font-family:var(--serif);font-size:22px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1.32;margin-top:6px;}
+.preview-card{margin-top:12px;display:flex;flex-direction:column;gap:12px;}
+.preview-fig{
+  margin:0;overflow:hidden;border-radius:20px;background:#141B2B;
+  border:1px solid rgba(200,160,85,.36);
+  box-shadow:0 6px 18px rgba(24,34,51,.12);
+}
+.preview-fig img{display:block;width:100%;height:auto;}
+.preview-fig figcaption{
+  padding:9px 14px 11px;border-top:1px solid rgba(200,160,85,.22);
+  font-size:12.5px;font-weight:600;color:#C9D0DD;letter-spacing:-.01em;line-height:1.5;
+  text-align:center;
+}
+
 /* ============ 4. 자격증 (명리심리상담사) ============ */
 .cert{padding:16px 16px 0;}
 .cert-card{
@@ -210,6 +227,7 @@ img{max-width:100%;}
   border:1px solid #E4CF9F;border-radius:6px;padding:1px 6px;letter-spacing:-.01em;line-height:1.45;white-space:nowrap;
 }
 .opt-desc{display:block;font-size:12.5px;font-weight:500;color:var(--muted-2);margin-top:2px;letter-spacing:-.02em;line-height:1.4;}
+.opt-note{margin-top:9px;padding:1px 2px 0;font-size:12px;font-weight:500;color:var(--muted-2);letter-spacing:-.01em;line-height:1.5;}
 .opt-price{flex:0 0 auto;text-align:right;white-space:nowrap;}
 .opt-was{display:block;font-size:11px;font-weight:600;color:#7A8496;line-height:1.3;letter-spacing:-.01em;}
 .opt-was s{text-decoration:line-through;text-decoration-thickness:1.2px;}
@@ -361,9 +379,9 @@ img{max-width:100%;}
 }
 .consent-detail b{color:var(--ink);font-weight:700;}
 .cta-btn{
-  width:100%;min-height:60px;margin-top:11px;padding:12px 12px;border-radius:16px;
+  width:100%;min-height:60px;margin-top:11px;padding:10px 12px;border-radius:16px;
   border:1px solid rgba(255,255,255,.26);
-  display:flex;align-items:center;justify-content:center;text-align:center;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-align:center;
   color:#FFFFFF;font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.25;white-space:nowrap;
   background:
     radial-gradient(120% 150% at 0% 0%, rgba(255,255,255,.20) 0%, rgba(255,255,255,0) 46%),
@@ -371,6 +389,8 @@ img{max-width:100%;}
   box-shadow:0 9px 20px rgba(29,67,201,.30), 0 2px 4px rgba(15,23,42,.18), inset 0 1px 0 rgba(255,255,255,.24);
 }
 .cta-btn:active{transform:translateY(1px);}
+.cta-btn .cta-main{display:block;}
+.cta-btn .cta-sub{display:block;font-size:13px;font-weight:700;letter-spacing:-.01em;line-height:1.35;opacity:.92;}
 .cta-btn.bank{
   background:
     radial-gradient(120% 150% at 0% 0%, rgba(255,255,255,.14) 0%, rgba(255,255,255,0) 46%),
@@ -566,6 +586,26 @@ window.PAYAPP_CONFIG = {
     </div>
   </section>
 
+  <!-- ============ 3-2. 고급 분석 미리보기 (1인 정밀 사주) ============ -->
+  <section class="preview" id="preview" aria-labelledby="previewTitle">
+    <div class="preview-head">
+      <span class="eyebrow">PREVIEW</span>
+      <h2 class="preview-title" id="previewTitle">고급 분석(1인 정밀 사주) 시<br>이런 분석서를 받으세요</h2>
+    </div>
+    <div class="preview-card">
+      <figure class="preview-fig">
+        <img src="assets/sample-preview.gif" width="440" height="645" loading="lazy" decoding="async"
+             alt="담결명리원 1인 정밀 사주 분석서(나전 자개 에디션, 총 151페이지) 표지부터 마지막 장까지 넘겨 보는 실제 분석서 미리보기">
+        <figcaption>표지부터 마지막 장까지 · 실제 분석서를 넘겨 보는 미리보기</figcaption>
+      </figure>
+      <figure class="preview-fig">
+        <img src="assets/sample-toc.png" width="875" height="1240" loading="lazy" decoding="async"
+             alt="담결명리원 사주 분석서 차례 — 제1부 나의 사주팔자 상세분석(7쪽)부터 제10부 앞으로의 10년간 운명 분석(131쪽)까지 총 10부">
+        <figcaption>차례 미리보기 · 제1부 나의 사주팔자 상세분석 ~ 제10부 앞으로의 10년간 운명 분석</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ============ 4. 자격증 (명리심리상담사) ============ -->
   <section class="cert" id="cert" aria-label="명리심리상담사 자격증">
     <figure class="cert-card">
@@ -593,7 +633,7 @@ window.PAYAPP_CONFIG = {
     <div class="order-head">
       <span class="eyebrow">ORDER</span>
       <h2 class="order-title" id="orderTitle">신청 · 결제</h2>
-      <p class="order-sub">1분이면 끝나요 · 카드결제는 결제 즉시 접수</p>
+      <p class="order-sub">1분이면 끝나요 · 카드·간편결제·계좌이체는 결제 즉시 접수</p>
     </div>
 
     <form id="orderForm" novalidate autocomplete="on">
@@ -614,7 +654,7 @@ window.PAYAPP_CONFIG = {
               <span class="opt-title">핵심 맛보기 사주 <span class="tagline">부담 없이</span></span>
               <span class="opt-price"><span class="opt-now">9,900원</span></span>
             </span>
-            <span class="opt-desc">가장 궁금한 고민 1가지 핵심 풀이<br>PDF/카톡 24시간 내 발송</span>
+            <span class="opt-desc">1~5쪽 기본 사주 분석표</span>
           </span>
         </label>
 
@@ -656,6 +696,8 @@ window.PAYAPP_CONFIG = {
             <span class="opt-desc">궁합 + 각자 분석지 PDF</span>
           </span>
         </label>
+
+        <p class="opt-note">※ 모든 상품은 직접 풀이해 결제 후 24시간 이내 PDF로 발송됩니다.</p>
       </section>
 
       <!-- ② 신청 정보 -->
@@ -783,8 +825,8 @@ window.PAYAPP_CONFIG = {
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.2" y="4.8" width="19.6" height="14.4" rx="3.2" stroke="#FFFFFF" stroke-width="1.9"/><rect x="2.8" y="8.2" width="18.4" height="3.1" fill="#FFFFFF" fill-opacity=".92"/><rect x="5.6" y="13.6" width="5.2" height="1.9" rx=".95" fill="#FFFFFF" fill-opacity=".9"/></svg>
           </span>
           <span class="pay-body">
-            <span class="pay-title">카드 · 카카오페이 · 네이버페이</span>
-            <span class="pay-sub">페이앱 안전결제 · 즉시 결제</span>
+            <span class="pay-title">카드 · 간편결제 · 계좌이체</span>
+            <span class="pay-sub">페이앱 안전결제 · 자동 확인·문자 발송</span>
           </span>
           <span class="pay-check" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.6 L10 17.4 L19 7.2" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -798,7 +840,7 @@ window.PAYAPP_CONFIG = {
           </span>
           <span class="pay-body">
             <span class="pay-title">무통장 입금</span>
-            <span class="pay-sub">카카오뱅크 · 예금주 담결명리원</span>
+            <span class="pay-sub">카카오뱅크로 직접 입금 후 카톡 확인</span>
           </span>
           <span class="pay-check" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12.6 L10 17.4 L19 7.2" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -818,7 +860,7 @@ window.PAYAPP_CONFIG = {
                   <strong class="bank-num" id="bankNumText">3333-37-3735350</strong>
                   <button type="button" class="copy-btn" id="bankCopy">계좌번호 복사</button>
                 </div>
-                <p class="bank-tip">입금 금액 <b id="bankAmt">29,800원</b> · 입금자명은 주문하신 분 이름으로 남겨 주세요.<br>아래 버튼을 눌러 신청하시면 주문서와 함께 입금 확인 방법을 안내해 드려요.</p>
+                <p class="bank-tip">입금 금액 <b id="bankAmt">29,800원</b> · 입금자명은 주문하신 분 성함으로 남겨 주세요.<br><b>입금 후 카카오톡으로 입금하신 성함과 고민·생년월일시를 보내 주세요.</b><br>아래 버튼을 눌러 신청하시면 주문서와 함께 입금 확인 방법을 안내해 드려요.</p>
               </div>
             </div>
           </div>
@@ -849,7 +891,7 @@ window.PAYAPP_CONFIG = {
         </div>
         <p class="err err-center" id="errAgree" role="alert" hidden></p>
 
-        <button class="cta-btn" id="ctaBtn" type="button">29,800원 카드로 바로 결제하기</button>
+        <button class="cta-btn" id="ctaBtn" type="button"><span class="cta-main">29,800원 결제하기</span><span class="cta-sub">카드 · 간편결제 · 계좌이체</span></button>
         <p class="cta-assure" id="ctaAssure"><b>결제 즉시 접수 완료</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1</p>
         <p class="cta-foot">담결명리원 · 15년 경력 명리심리상담사</p>
       </div>
@@ -881,7 +923,8 @@ window.PAYAPP_CONFIG = {
           <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 9 L12 16 L19 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>결제가 확인된 때부터 24시간 이내에 적어 주신 카톡 번호 또는 이메일로 PDF 분석서를 보내드려요. 분석서는 직접 명식을 읽고 작성하므로 순서대로 차례로 발송됩니다. 무통장 입금은 입금이 확인된 때부터 계산해요.</p>
+          <p>결제가 확인된 때부터 24시간 이내에 카톡 번호 또는 이메일로 PDF 분석서를 보내드려요. 분석서는 직접 명식을 읽고 작성하므로 순서대로 차례로 발송됩니다.</p>
+          <p>무통장 입금은 입금이 확인된 때부터 계산하고, 카드·간편결제·계좌이체로 결제하신 분은 결제 후 페이앱 결제 메모 또는 카카오톡 1:1로 성함과 생년월일시를 남겨 주세요.</p>
         </div></div>
       </div>
 
@@ -914,7 +957,8 @@ window.PAYAPP_CONFIG = {
           <svg class="chev" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 9 L12 16 L19 9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </button>
         <div class="faq-a"><div class="faq-a-inner">
-          <p>카드·카카오페이·네이버페이(페이앱 안전결제)와 무통장 입금(카카오뱅크 3333-37-3735350 · 예금주 담결명리원)을 이용하실 수 있어요. 분석을 시작하기 전에는 전액 환불해 드리고, 분석을 시작한 뒤에는 실제로 진행된 만큼을 공제하고 남은 금액을 환불해 드려요. PDF를 보내드린 뒤에는 디지털 콘텐츠 특성상 단순 변심에 의한 환불은 어렵습니다.</p>
+          <p>카드·카카오페이·네이버페이·계좌이체(페이앱 안전결제)와 무통장 입금(카카오뱅크 3333-37-3735350 · 예금주 담결명리원)을 모두 이용하실 수 있어요. 무통장 입금은 입금 후 카카오톡으로 입금하신 성함과 고민·생년월일시를 보내 주세요.</p>
+          <p>분석을 시작하기 전에는 전액 환불해 드리고, 분석이 시작된 뒤에는 개인 맞춤 디지털 콘텐츠 특성상 환불이 불가합니다. 1인 정밀 사주(고급 분석)는 분석서를 받으신 날부터 7일간 카카오톡으로 무제한 추가 질문이 가능합니다.</p>
         </div></div>
       </div>
 
@@ -953,10 +997,11 @@ window.PAYAPP_CONFIG = {
     </div>
     <p class="footer-tag">15년 경력 명리심리상담사</p>
     <dl class="biz" aria-label="사업자 정보">
-      <div><dt>상호명</dt><dd>담결명리원 · 대표 김보빈</dd></div>
+      <div><dt>상호명</dt><dd>담결명리원</dd></div>
+      <div><dt>대표</dt><dd>김보빈</dd></div>
       <div><dt>사업자등록번호</dt><dd>111-52-25218</dd></div>
       <div><dt>통신판매업</dt><dd>제2026-부산사상구-0224호</dd></div>
-      <div><dt>사업장</dt><dd>부산광역시 사상구 사상로 330, 6층 601호 B04 (덕포동, 인디안아울렛)</dd></div>
+      <div><dt>사업장 주소</dt><dd>부산광역시 사상구 사상로 330, 6층 601호 B04 (덕포동, 인디안아울렛)</dd></div>
       <div><dt>고객센터</dt><dd><a href="tel:01057222235">010-5722-2235</a></dd></div>
       <div><dt>이메일</dt><dd><a href="mailto:damgyeolsaju@gmail.com">damgyeolsaju@gmail.com</a></dd></div>
     </dl>
@@ -1024,7 +1069,7 @@ window.PAYAPP_CONFIG = {
   var KAKAO_URL = 'https://pf.kakao.com/_dAJKX/chat';
   var BANK = { bank: '카카오뱅크', num: '3333-37-3735350', holder: '담결명리원' };
   var PRODUCTS = {
-    bait: { name: '핵심 맛보기 사주 (1가지 고민 집중)', priceText: '9,900원', wasText: '' },
+    bait: { name: '핵심 맛보기 사주 (1~5쪽 기본 사주 분석표)', priceText: '9,900원', wasText: '' },
     newyear: { name: '2027 신년운세 (월별 좋은 달·조심할 달 집중 분석)', priceText: '19,800원', wasText: '' },
     single: { name: '1인 정밀 사주 분석서', priceText: '29,800원', wasText: '59,600원' },
     couple: { name: '2인 궁합 포함 (궁합 + 각자 분석지 PDF)', priceText: '55,000원', wasText: '' }
@@ -1145,14 +1190,15 @@ window.PAYAPP_CONFIG = {
   function render() {
     var p = PRODUCTS[state.product];
     var btn = $('ctaBtn');
-    btn.textContent = state.pay === 'card'
-      ? p.priceText + ' 카드로 바로 결제하기'
-      : p.priceText + ' 무통장 입금 신청하기';
-    btn.classList.toggle('bank', state.pay === 'bank');
+    var isBank = state.pay === 'bank';
+    btn.innerHTML = isBank
+      ? '<span class="cta-main">' + p.priceText + ' 무통장 입금 신청하기</span><span class="cta-sub">카카오뱅크 계좌로 직접 입금</span>'
+      : '<span class="cta-main">' + p.priceText + ' 결제하기</span><span class="cta-sub">카드 · 간편결제 · 계좌이체</span>';
+    btn.classList.toggle('bank', isBank);
     $('bankAmt').textContent = p.priceText;
-    $('ctaAssure').innerHTML = state.pay === 'card'
-      ? '<b>결제 즉시 접수 완료</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1'
-      : '<b>입금 확인 후 바로 접수</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1';
+    $('ctaAssure').innerHTML = isBank
+      ? '<b>입금 확인 후 바로 접수</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1'
+      : '<b>결제 즉시 접수 완료</b> · 24시간 내 PDF 발송 · 문의: 카톡 1:1';
   }
 
   /* ---------------- 시간 모름 토글 ---------------- */
@@ -1320,7 +1366,7 @@ window.PAYAPP_CONFIG = {
     L.push('상품: ' + p.name);
     L.push('금액: ' + p.priceText + (p.wasText ? ' (정가 ' + p.wasText + ' · 50% 할인)' : ''));
     L.push('결제 방법: ' + (state.pay === 'card'
-      ? '카드 · 카카오페이 · 네이버페이 (페이앱)'
+      ? '카드 · 간편결제 · 계좌이체 (페이앱)'
       : '무통장 입금 (' + BANK.bank + ' ' + BANK.num + ' · 예금주 ' + BANK.holder + ')'));
     L.push('이름: ' + $('name').value.trim() + ' (' + radioValue('calType') + ' · ' + radioValue('gender') + ')');
     L.push('생년월일: ' + $('birthDate').value.trim());
@@ -1375,9 +1421,9 @@ window.PAYAPP_CONFIG = {
     modalOrder = order;
 
     $('modalKicker').textContent = isBank ? '무통장 입금 신청' : '주문서 접수';
-    $('modalTitle').textContent = isBank ? '입금하시면 바로 접수돼요' : '주문서가 준비됐어요';
+    $('modalTitle').textContent = isBank ? '입금 확인 후 바로 접수돼요' : '주문서가 준비됐어요';
     $('modalLead').innerHTML = isBank
-      ? '아래 계좌로 <b>' + p.priceText + '</b> 입금하신 뒤, 카톡으로 입금 확인을 남겨 주세요.'
+      ? '아래 계좌로 <b>' + p.priceText + '</b> 입금하신 뒤, 카카오톡으로 <b>입금하신 성함과 고민·생년월일시</b>를 보내 주세요.'
       : '아래 주문서를 복사해 <b>카톡 1:1</b>로 보내 주시면 결제 링크를 바로 보내드려요.<br>바로 입금하실 분은 아래 계좌를 이용해 주세요.';
     $('modalAmt').textContent = p.priceText;
     $('modalOrderText').textContent = order;
